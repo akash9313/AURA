@@ -1,0 +1,12 @@
+from dataclasses import dataclass, field
+
+
+@dataclass
+class MissionConfig:
+    max_total_repair_attempts: int = 3
+    max_total_execution_time: int = 600
+    max_files_modified: int = 10
+    max_total_patch_size_bytes: int = 51200
+    max_dependency_changes: int = 5
+    max_failed_steps: int = 3
+    approval_policy: str = "automatic"
